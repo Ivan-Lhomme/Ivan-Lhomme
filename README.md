@@ -1,7 +1,7 @@
 # Welcome to my GitHub 👋
 
 ## About me
-I'm a french dev passionate by IT and recently i look at the cybersecurity a passionate domain. I play video game ... may be too  much ... but that just to test my game i promise. I'm currently learning web dev at CODA in Orléans.
+I'm a french dev passionate by IT and recently i'm looking at the cybersecurity a passionate domain. I play video game ... may be too  much ... but that just to test my game i promise. I'm currently learning web dev at CODA in Orléans.
 
 ## skills
 <div>
