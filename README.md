@@ -8,6 +8,7 @@ I'm a french dev passionate by IT and recently i'm looking at the cybersecurity 
 <div>
   <a href="https://www.c-language.org/"><img alt="Static Badge" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /></a>
   <a href="https://isocpp.org/"><img alt="Static Badge" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=C%2B%2B&logoColor=white"></a>
+  <a href="https://www.java.com/fr/"><img alt="Static Badge" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"></a>
   <a href="https://go.dev/"><img alt="Static Badge" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=Go&logoColor=white"></a>
   <a href="https://rust-lang.org/"><img alt="Static Badge" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=Rust&logoColor=white"></a>
   <a href="https://www.typescriptlang.org/"><img alt="Static Badge" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
